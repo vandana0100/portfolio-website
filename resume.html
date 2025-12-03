@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vandana Bhangu - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', 'Helvetica', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #fff;
+        }
+
+        .resume-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #6366f1;
+        }
+
+        .resume-header h1 {
+            font-size: 2.5rem;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .resume-contact {
+            color: #64748b;
+            font-size: 1rem;
+        }
+
+        .resume-contact a {
+            color: #6366f1;
+            text-decoration: none;
+        }
+
+        .resume-section {
+            margin-bottom: 30px;
+        }
+
+        .resume-section h2 {
+            font-size: 1.4rem;
+            color: #6366f1;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .resume-item {
+            margin-bottom: 20px;
+        }
+
+        .resume-item h3 {
+            font-size: 1.1rem;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+
+        .resume-org {
+            color: #6366f1;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .resume-date {
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .resume-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .resume-section ul li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        .resume-section ul li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #6366f1;
+            font-weight: bold;
+        }
+
+        .skills-grid-resume {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .skills-grid-resume div {
+            padding: 10px;
+            background: #f8fafc;
+            border-radius: 5px;
+        }
+
+        .competencies-grid {
+            display: grid;
+            gap: 10px;
+        }
+
+        .competencies-grid div {
+            padding: 10px;
+            background: #f8fafc;
+            border-radius: 5px;
+            line-height: 1.6;
+        }
+
+        .additional-info {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .additional-info li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+            color: #475569;
+        }
+
+        .additional-info li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #6366f1;
+            font-weight: bold;
+        }
+
+        @media print {
+            body {
+                padding: 20px;
+            }
+            .resume-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-header">
+        <h1>VANDANA BHANGU</h1>
+        <p class="resume-contact">
+            Email: <a href="mailto:vandanabhangu01@gmail.com">vandanabhangu01@gmail.com</a> | 
+            Phone: <a href="tel:4313239757">431-323-9757</a> | 
+            Winnipeg, Manitoba
+        </p>
+    </div>
+
+    <div class="resume-section">
+        <h2>PROFESSIONAL SUMMARY</h2>
+        <p>
+            Enthusiastic Application Development & Delivery student with hands-on experience building web applications, 
+            managing databases, and collaborating in Agile teams. Strong foundation in JavaScript, Python, HTML/CSS, 
+            and SQL, with experience using Git, UI/UX principles, and requirement gathering. Skilled in teamwork, 
+            communication, and problem-solving — core competencies emphasized at the ACE Project Space. Excited to 
+            contribute to real-world industry projects, work with clients, and support full project lifecycles from 
+            requirements to delivery.
+        </p>
+    </div>
+
+    <div class="resume-section">
+        <h2>EDUCATION</h2>
+        <div class="resume-item">
+            <h3>Application Development and Delivery</h3>
+            <p class="resume-org">Red River College Polytechnic</p>
+            <p class="resume-date">Expected Graduation: 2026 | Winnipeg, Manitoba</p>
+            <ul>
+                <li>Comprehensive program covering full-stack development, software engineering, and project management</li>
+                <li>Coursework includes web development, database management, API integration, and DevOps practices</li>
+                <li>Hands-on experience with microservices architecture, containerization, and cloud platforms</li>
+                <li>Training in Agile methodologies, project management, and client communication</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>TECHNICAL SKILLS</h2>
+        <div class="skills-grid-resume">
+            <div>
+                <strong>Languages:</strong> JavaScript, Python, HTML5, CSS3
+            </div>
+            <div>
+                <strong>Web Development:</strong> React (basic), Bootstrap, REST APIs
+            </div>
+            <div>
+                <strong>Backend & Databases:</strong> Node.js (basic), Express.js (basic), MySQL, SQL
+            </div>
+            <div>
+                <strong>Tools:</strong> Git & GitHub, VS Code, Postman
+            </div>
+            <div>
+                <strong>Methodologies:</strong> Agile/Scrum, Task Tracking, Requirements Gathering, UI/UX Principles
+            </div>
+            <div>
+                <strong>Soft Skills:</strong> Communication, Teamwork, Time Management, Problem-Solving, Leadership
+            </div>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>PROJECTS</h2>
+        
+        <div class="resume-item">
+            <h3>Banking Application</h3>
+            <p class="resume-date">2025 | Personal Project</p>
+            <ul>
+                <li>Developed a full-stack banking application using microservices architecture with multiple services written in different programming languages</li>
+                <li>Implemented backend services using Python (Flask) and Node.js, integrated via RESTful APIs</li>
+                <li>Configured NGINX as a reverse proxy to route requests and manage service communication</li>
+                <li>Containerized application using Docker and orchestrated services with Docker Compose</li>
+                <li>Implemented core banking features including user authentication, deposit, withdrawal, and balance checking</li>
+                <li>Applied DevOps practices including automated deployment and service orchestration</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <h3>Student Portfolio Website</h3>
+            <p class="resume-date">2025 | Personal Project</p>
+            <ul>
+                <li>Designed and developed a responsive portfolio website using HTML5, CSS3, and Bootstrap</li>
+                <li>Integrated with backend services via API calls to showcase full-stack capabilities</li>
+                <li>Implemented modern UI/UX design principles ensuring accessibility and user experience</li>
+                <li>Deployed application using containerization for consistent deployment across environments</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <h3>Task Management Application</h3>
+            <p class="resume-date">2025 | Academic Project</p>
+            <ul>
+                <li>Built a task management application using Python and Tkinter for desktop interface</li>
+                <li>Implemented CRUD operations with data persistence and user-friendly interface</li>
+                <li>Demonstrated understanding of object-oriented programming principles and software design patterns</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>VOLUNTEER EXPERIENCE</h2>
+        
+        <div class="resume-item">
+            <h3>Technology Mentor</h3>
+            <p class="resume-org">Community Coding Workshop</p>
+            <p class="resume-date">2024 - Present | Winnipeg, Manitoba</p>
+            <ul>
+                <li>Mentored aspiring developers in programming fundamentals and web development technologies</li>
+                <li>Facilitated group learning sessions and one-on-one coding assistance</li>
+                <li>Developed and delivered workshops on HTML/CSS, JavaScript, and version control using Git</li>
+                <li>Fostered collaborative learning environment emphasizing teamwork and problem-solving skills</li>
+                <li>Created documentation and learning resources to support student success</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <h3>Web Development Volunteer</h3>
+            <p class="resume-org">Local Non-Profit Organization</p>
+            <p class="resume-date">2024 | Winnipeg, Manitoba</p>
+            <ul>
+                <li>Collaborated with a team to redesign and update organization's website</li>
+                <li>Gathered requirements from stakeholders and translated them into technical specifications</li>
+                <li>Implemented responsive web design ensuring accessibility across devices</li>
+                <li>Participated in Agile meetings, providing progress updates and managing project tasks</li>
+                <li>Conducted user testing and incorporated feedback to improve user experience</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>CORE COMPETENCIES</h2>
+        <div class="competencies-grid">
+            <div>
+                <strong>Technical:</strong> Full-stack development, API integration, database design, source control management, containerization, cloud deployment
+            </div>
+            <div>
+                <strong>Project Management:</strong> Agile methodologies, scope management, task tracking and prioritization, requirements gathering, documentation
+            </div>
+            <div>
+                <strong>Soft Skills:</strong> Communication, teamwork, problem-solving, time management, leadership, client relations, presentation skills
+            </div>
+            <div>
+                <strong>Work Style:</strong> Independent and remote work capability, collaborative team player, adaptable to changing requirements, detail-oriented
+            </div>
+        </div>
+    </div>
+
+    <div class="resume-section">
+        <h2>ADDITIONAL INFORMATION</h2>
+        <ul class="additional-info">
+            <li>Available for in-person and remote work (hybrid model)</li>
+            <li>Strong understanding of RACSI framework and accountability structures</li>
+            <li>Experience working with existing codebases and legacy systems</li>
+            <li>Committed to continuous learning and staying current with industry best practices</li>
+            <li>Excellent written and verbal communication skills</li>
+        </ul>
+    </div>
+
+    <script>
+        // Add print functionality
+        window.onload = function() {
+            // Optional: Auto-print when page loads (uncomment if desired)
+            // window.print();
+        };
+    </script>
+</body>
+</html>
+
